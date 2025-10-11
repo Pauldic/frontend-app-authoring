@@ -110,6 +110,19 @@ const StudioHome = () => {
       );
     }
 
+    if (hasAbilityToCreateNewCourse) {
+      headerButtons.push(
+        <Button
+          variant="outline-primary"
+          iconBefore={AddIcon}
+          size="sm"
+          onClick={() => window.open(`${getConfig().STUDIO_BASE_URL}/bulk/enrollment`)}
+        >
+          {intl.formatMessage(messages.bulkEnrollmentBtnText)}
+        </Button>,
+      );
+    }
+
     return headerButtons;
   }, [location, userIsActive, isFailedLoadingPage]);
 
