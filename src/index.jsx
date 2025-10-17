@@ -22,6 +22,7 @@ import {
   LibraryLayout,
   PreviewChangesEmbed,
 } from './library-authoring';
+import BulkEnrollment from './bulk-enrollment/BulkEnrollment';
 import initializeStore from './store';
 import CourseAuthoringRoutes from './CourseAuthoringRoutes';
 import Head from './head/Head';
@@ -62,6 +63,7 @@ const App = () => {
     createRoutesFromElements(
       <Route>
         <Route path="/home" element={<StudioHome />} />
+        <Route path="/bulk/enrollment" element={<BulkEnrollment />} />
         <Route path="/libraries" element={<StudioHome />} />
         <Route path="/libraries-v1" element={<StudioHome />} />
         <Route path="/library/create" element={<CreateLibrary />} />

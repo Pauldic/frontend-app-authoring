@@ -116,7 +116,9 @@ const StudioHome = () => {
           variant="outline-primary"
           iconBefore={AddIcon}
           size="sm"
-          onClick={() => window.open(`${getConfig().STUDIO_BASE_URL}/bulk/enrollment`)}
+          onClick={() => navigate('/bulk/enrollment')}
+          data-testid="new-enrollment-button"
+          // onClick={() => window.open(`${getConfig().STUDIO_BASE_URL}/bulk/enrollment`)}
         >
           {intl.formatMessage(messages.bulkEnrollmentBtnText)}
         </Button>,
