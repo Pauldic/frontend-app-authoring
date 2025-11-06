@@ -22,7 +22,7 @@ import {
   LibraryLayout,
   PreviewChangesEmbed,
 } from './library-authoring';
-import BulkEnrollment from './bulk-enrollment/BulkEnrollment';
+import { BulkEnrollment } from './bulk-enrollment/BulkEnrollment';
 import initializeStore from './store';
 import CourseAuthoringRoutes from './CourseAuthoringRoutes';
 import Head from './head/Head';
