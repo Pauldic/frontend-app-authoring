@@ -91,7 +91,7 @@ const FilesPage = ({
     usageErrorMessages: errorMessages.usageMetrics,
     fileType: 'file',
   };
-  const maxFileSize = 100 * 1048576;
+  const maxFileSize = 4 * 1024 * 1024 * 1024;  // 4 * 1024 * 1024 (4mb);
 
   const activeColumn = {
     id: 'activeStatus',

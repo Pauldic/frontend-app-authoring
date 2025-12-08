@@ -174,7 +174,7 @@ const VideosPage = ({
   const infoModalSidebar = (video, activeTab, setActiveTab) => (
     VideoInfoModalSidebar({ video, activeTab, setActiveTab })
   );
-  const maxFileSize = videoUploadMaxFileSize * 1073741824;
+  const maxFileSize = videoUploadMaxFileSize * 1024 * 1024 * 1024;  // videoUploadMaxFileSize * 1024 * 1024 * 1024
   const transcriptColumn = {
     id: 'transcriptStatus',
     Header: 'Transcript',
