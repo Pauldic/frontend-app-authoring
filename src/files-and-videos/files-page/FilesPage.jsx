@@ -191,6 +191,9 @@ const FilesPage = ({
         />
         <div className="h2">
           <FormattedMessage {...messages.heading} />
+          <em style={{ fontSize: '0.5em', fontWeight: 100 }}>
+            Uploads are done in the background and will reflect once completed
+          </em>
         </div>
         {loadingStatus !== RequestStatus.FAILED && (
           <>
